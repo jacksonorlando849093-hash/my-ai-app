@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Multi-Speaker Dialogue TTS Video Creator",
+  "description": "Create dialogues with multiple speakers, customize their emotional tones and voices, generate a visual dialogue layout, and export as fully synced video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
